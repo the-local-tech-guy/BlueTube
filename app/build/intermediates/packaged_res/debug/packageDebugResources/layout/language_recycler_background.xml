@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="25dp">
+    <TextView
+        android:textSize="16dp"
+        android:textColor="@color/my_black"
+        android:gravity="start"
+        android:id="@+id/txt_language"
+        android:paddingBottom="5dp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="English"
+        android:fontFamily="@font/outfit_regular"
+        android:textDirection="locale"
+        android:layout_marginEnd="10dp"
+        app:layout_constraintEnd_toStartOf="@+id/btn_radio"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:textSize="12dp"
+        android:textColor="@color/my_grey"
+        android:gravity="start"
+        android:id="@+id/translationText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="English"
+        android:fontFamily="@font/outfit_regular"
+        android:textDirection="locale"
+        app:layout_constraintEnd_toEndOf="@+id/txt_language"
+        app:layout_constraintStart_toStartOf="@+id/txt_language"
+        app:layout_constraintTop_toBottomOf="@+id/txt_language"/>
+    <RadioButton
+        android:id="@+id/btn_radio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleX="1.2"
+        android:scaleY="1.2"
+        android:buttonTint="@color/my_grey"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

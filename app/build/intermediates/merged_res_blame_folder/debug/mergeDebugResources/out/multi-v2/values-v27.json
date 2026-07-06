@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "app.youtubeweb.android.app-mergeDebugResources-40:/values-v27/values-v27.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\bmxja\\OneDrive\\Desktop\\Youtube Web_v1.0\\app\\src\\main\\res\\values-v27\\styles.xml",
+                    "from": {
+                        "startLines": "2,4,6,9",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "57,159,273,459",
+                        "endLines": "3,5,8,11",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "153,267,453,651"
+                    },
+                    "to": {
+                        "startLines": "2,4,6,9",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,155,267,450",
+                        "endLines": "3,5,8,11",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "150,262,445,640"
+                    }
+                }
+            ]
+        }
+    ]
+}

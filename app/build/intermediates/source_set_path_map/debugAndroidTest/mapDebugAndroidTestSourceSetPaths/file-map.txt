@@ -1,0 +1,6 @@
+app.youtubeweb.android.test.app-core-1.6.1-0 C:\Users\bmxja\.gradle\caches\8.13\transforms\16d862fc7bf1b2b3536e0c38833460d8\transformed\core-1.6.1\res
+app.youtubeweb.android.test.app-androidTest-1 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\generated\res\resValues\androidTest\debug
+app.youtubeweb.android.test.app-updated_navigation_xml-2 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\generated\updated_navigation_xml\debugAndroidTest
+app.youtubeweb.android.test.app-mergeDebugAndroidTestResources-3 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+app.youtubeweb.android.test.app-mergeDebugAndroidTestResources-4 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+app.youtubeweb.android.test.app-debugAndroidTest-5 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

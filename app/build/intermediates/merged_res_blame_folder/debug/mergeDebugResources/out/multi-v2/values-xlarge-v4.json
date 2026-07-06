@@ -1,0 +1,36 @@
+{
+    "logs": [
+        {
+            "outputFile": "app.youtubeweb.android.app-mergeDebugResources-40:/values-xlarge-v4/values-xlarge-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\bmxja\\.gradle\\caches\\8.13\\transforms\\e1d7a92ddd284a847e28e9decbadc750\\transformed\\appcompat-1.7.0\\res\\values-xlarge-v4\\values-xlarge-v4.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,126",
+                        "endColumns": "70,70",
+                        "endOffsets": "121,192"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\bmxja\\OneDrive\\Desktop\\Youtube Web_v1.0\\app\\src\\main\\res\\values-xlarge\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "57,117,177,235",
+                        "endColumns": "58,58,56,56",
+                        "endOffsets": "111,171,229,287"
+                    },
+                    "to": {
+                        "startLines": "4,5,6,7",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "197,256,315,372",
+                        "endColumns": "58,58,56,56",
+                        "endOffsets": "251,310,367,424"
+                    }
+                }
+            ]
+        }
+    ]
+}

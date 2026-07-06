@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "app.youtubeweb.android.app-mergeDebugResources-40:/values-large-v4/values-large-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\bmxja\\OneDrive\\Desktop\\Youtube Web_v1.0\\app\\src\\main\\res\\values-large\\styles.xml",
+                    "from": {
+                        "startLines": "2,4,6,8,10,16",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "57,182,319,462,617,1089",
+                        "endLines": "3,5,7,9,15,21",
+                        "endColumns": "12,12,12,12,12,12",
+                        "endOffsets": "176,313,456,611,1083,1557"
+                    },
+                    "to": {
+                        "startLines": "9,11,15,17,19,25",
+                        "startColumns": "4,4,4,4,4,4",
+                        "startOffsets": "466,589,954,1095,1248,1714",
+                        "endLines": "10,12,16,18,24,30",
+                        "endColumns": "12,12,12,12,12,12",
+                        "endOffsets": "584,719,1090,1243,1709,2177"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\bmxja\\OneDrive\\Desktop\\Youtube Web_v1.0\\app\\src\\main\\res\\values-large\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "57,117,178,239,299,359,417",
+                        "endColumns": "58,59,59,58,58,56,56",
+                        "endOffsets": "111,172,233,293,353,411,469"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,114,174,234,293,352,409",
+                        "endColumns": "58,59,59,58,58,56,56",
+                        "endOffsets": "109,169,229,288,347,404,461"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\bmxja\\.gradle\\caches\\8.13\\transforms\\052d85066e437054337ea2ca39b674aa\\transformed\\material-1.12.0\\res\\values-large-v4\\values-large-v4.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,169",
+                        "endColumns": "113,115",
+                        "endOffsets": "164,280"
+                    },
+                    "to": {
+                        "startLines": "13,14",
+                        "startColumns": "4,4",
+                        "startOffsets": "724,838",
+                        "endColumns": "113,115",
+                        "endOffsets": "833,949"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:id="@+id/rootMainFilter"
+    android:paddingBottom="40dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:id="@+id/txt_cat_name"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="Your text:skjfsdjkgfsdklgklghsdljkgh"
+        android:fontFamily="@font/outfit_regular"
+        android:layout_marginEnd="50dp"
+        android:layout_alignParentStart="true"/>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="15dp"
+        android:layout_alignParentEnd="true">
+        <CheckBox
+            android:id="@+id/checkBoxItem"
+            android:layout_width="24sp"
+            android:layout_height="24sp"
+            android:checked="false"
+            android:button="@drawable/custom_checkbox"/>
+    </LinearLayout>
+</RelativeLayout>

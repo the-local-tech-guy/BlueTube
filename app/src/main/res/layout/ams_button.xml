@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/relative_button"
+    android:background="@drawable/button_round"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.appmysite.baselibrary.composeview.AmsComposeView
+        android:id="@+id/composeViewButton"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/layout_button"
+        android:background="@drawable/button_round"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <Button
+            android:id="@+id/btn_View"
+            android:background="?android:attr/selectableItemBackground"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Button"/>
+    </LinearLayout>
+</RelativeLayout>

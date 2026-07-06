@@ -1,0 +1,46 @@
+app.youtubeweb.android.app-savedstate-ktx-1.2.1-0 C:\Users\bmxja\.gradle\caches\8.13\transforms\04f1079e246074621dc97a07186a56cb\transformed\savedstate-ktx-1.2.1\res
+app.youtubeweb.android.app-material-1.12.0-1 C:\Users\bmxja\.gradle\caches\8.13\transforms\052d85066e437054337ea2ca39b674aa\transformed\material-1.12.0\res
+app.youtubeweb.android.app-drawerlayout-1.1.1-2 C:\Users\bmxja\.gradle\caches\8.13\transforms\0866367cf95348dab5920300b4d3c9ab\transformed\drawerlayout-1.1.1\res
+app.youtubeweb.android.app-transition-1.5.0-3 C:\Users\bmxja\.gradle\caches\8.13\transforms\0a0a45bd656c336432950ee9fde59fe9\transformed\transition-1.5.0\res
+app.youtubeweb.android.app-lifecycle-runtime-ktx-2.6.2-4 C:\Users\bmxja\.gradle\caches\8.13\transforms\1536b131e98e0ac8df1008938ff7021c\transformed\lifecycle-runtime-ktx-2.6.2\res
+app.youtubeweb.android.app-emoji2-views-helper-1.3.0-5 C:\Users\bmxja\.gradle\caches\8.13\transforms\1a405df8345b2c91922982296a72ff4f\transformed\emoji2-views-helper-1.3.0\res
+app.youtubeweb.android.app-lifecycle-runtime-2.6.2-6 C:\Users\bmxja\.gradle\caches\8.13\transforms\1a8728b69fe09bec34d9ff53ce29ea8a\transformed\lifecycle-runtime-2.6.2\res
+app.youtubeweb.android.app-recyclerview-1.1.0-7 C:\Users\bmxja\.gradle\caches\8.13\transforms\3942436b00068e978a5d3ae6fa92da1e\transformed\recyclerview-1.1.0\res
+app.youtubeweb.android.app-coordinatorlayout-1.1.0-8 C:\Users\bmxja\.gradle\caches\8.13\transforms\3d9e7831379311eb18c4c4d624fe4270\transformed\coordinatorlayout-1.1.0\res
+app.youtubeweb.android.app-core-1.13.0-9 C:\Users\bmxja\.gradle\caches\8.13\transforms\449264ca24d5dca49e759f56c787a6e0\transformed\core-1.13.0\res
+app.youtubeweb.android.app-startup-runtime-1.1.1-10 C:\Users\bmxja\.gradle\caches\8.13\transforms\4a3ba95dbccda7600591ce17136dbe4a\transformed\startup-runtime-1.1.1\res
+app.youtubeweb.android.app-slidingpanelayout-1.2.0-11 C:\Users\bmxja\.gradle\caches\8.13\transforms\57a6ff29152b41df4f6bb9c5f91e64b1\transformed\slidingpanelayout-1.2.0\res
+app.youtubeweb.android.app-shimmer-0.5.0-12 C:\Users\bmxja\.gradle\caches\8.13\transforms\5ad767a2cfc68fbd38224e33f74cbe5c\transformed\shimmer-0.5.0\res
+app.youtubeweb.android.app-lifecycle-viewmodel-2.6.2-13 C:\Users\bmxja\.gradle\caches\8.13\transforms\5ed47eb030ec79525b6fec446307e75a\transformed\lifecycle-viewmodel-2.6.2\res
+app.youtubeweb.android.app-constraintlayout-2.1.4-14 C:\Users\bmxja\.gradle\caches\8.13\transforms\69bdd3af7924db3c9bf672c3fc76c652\transformed\constraintlayout-2.1.4\res
+app.youtubeweb.android.app-activity-ktx-1.9.1-15 C:\Users\bmxja\.gradle\caches\8.13\transforms\6e6428aade400bd86eac7e203628bb02\transformed\activity-ktx-1.9.1\res
+app.youtubeweb.android.app-cardview-1.0.0-16 C:\Users\bmxja\.gradle\caches\8.13\transforms\6fc78f03b5c534c4baf119e1deb79d72\transformed\cardview-1.0.0\res
+app.youtubeweb.android.app-viewpager2-1.0.0-17 C:\Users\bmxja\.gradle\caches\8.13\transforms\7381dd293cce0fd9c714193905bee42b\transformed\viewpager2-1.0.0\res
+app.youtubeweb.android.app-savedstate-1.2.1-18 C:\Users\bmxja\.gradle\caches\8.13\transforms\87d3fcbd34a6202d0759c2fa91b176ec\transformed\savedstate-1.2.1\res
+app.youtubeweb.android.app-core-splashscreen-1.2.0-19 C:\Users\bmxja\.gradle\caches\8.13\transforms\937883ad755d7fcd8abeafd71a01dba1\transformed\core-splashscreen-1.2.0\res
+app.youtubeweb.android.app-core-runtime-2.2.0-20 C:\Users\bmxja\.gradle\caches\8.13\transforms\992670a64577eb7ab4f79dba9a9958c9\transformed\core-runtime-2.2.0\res
+app.youtubeweb.android.app-emoji2-1.3.0-21 C:\Users\bmxja\.gradle\caches\8.13\transforms\99c43e2e14a0cf1a7f785e92daf782d1\transformed\emoji2-1.3.0\res
+app.youtubeweb.android.app-annotation-experimental-1.4.0-22 C:\Users\bmxja\.gradle\caches\8.13\transforms\9d28d35f9dbdb4aea7c8f3a24b33de28\transformed\annotation-experimental-1.4.0\res
+app.youtubeweb.android.app-fragment-1.5.4-23 C:\Users\bmxja\.gradle\caches\8.13\transforms\a752780461f6d73ba1c3aafbce3990a1\transformed\fragment-1.5.4\res
+app.youtubeweb.android.app-lifecycle-livedata-2.6.2-24 C:\Users\bmxja\.gradle\caches\8.13\transforms\a9563d7d926db4ecddf8158b8d2cba0c\transformed\lifecycle-livedata-2.6.2\res
+app.youtubeweb.android.app-lifecycle-livedata-core-2.6.2-25 C:\Users\bmxja\.gradle\caches\8.13\transforms\ac578be2b8a09daeed6706ebd86b8509\transformed\lifecycle-livedata-core-2.6.2\res
+app.youtubeweb.android.app-lifecycle-viewmodel-savedstate-2.6.2-26 C:\Users\bmxja\.gradle\caches\8.13\transforms\b28be4787e33db9e96fc4fef27aea355\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+app.youtubeweb.android.app-lifecycle-viewmodel-ktx-2.6.2-27 C:\Users\bmxja\.gradle\caches\8.13\transforms\b29df691aa05ddad4c2fad3276931f87\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+app.youtubeweb.android.app-lifecycle-livedata-core-ktx-2.6.2-28 C:\Users\bmxja\.gradle\caches\8.13\transforms\b6337eeaa8252aeb9e018cdf28eb5e00\transformed\lifecycle-livedata-core-ktx-2.6.2\res
+app.youtubeweb.android.app-preference-1.2.1-29 C:\Users\bmxja\.gradle\caches\8.13\transforms\c168ec6baac2f29b7c04149e0877d062\transformed\preference-1.2.1\res
+app.youtubeweb.android.app-activity-1.9.1-30 C:\Users\bmxja\.gradle\caches\8.13\transforms\ceadfff49f110db7d99025fc8126e8f0\transformed\activity-1.9.1\res
+app.youtubeweb.android.app-profileinstaller-1.3.1-31 C:\Users\bmxja\.gradle\caches\8.13\transforms\db89f7a9f7df6c1a7f0bce78f588582a\transformed\profileinstaller-1.3.1\res
+app.youtubeweb.android.app-appcompat-1.7.0-32 C:\Users\bmxja\.gradle\caches\8.13\transforms\e1d7a92ddd284a847e28e9decbadc750\transformed\appcompat-1.7.0\res
+app.youtubeweb.android.app-lifecycle-process-2.6.2-33 C:\Users\bmxja\.gradle\caches\8.13\transforms\e3f0995a4eef1b542419c68a78e1c782\transformed\lifecycle-process-2.6.2\res
+app.youtubeweb.android.app-media-1.7.0-34 C:\Users\bmxja\.gradle\caches\8.13\transforms\e46bd109e0698c97e0ebc93980d50b14\transformed\media-1.7.0\res
+app.youtubeweb.android.app-core-ktx-1.13.0-35 C:\Users\bmxja\.gradle\caches\8.13\transforms\e7f9be0cfc8f67e693eee22b0cbc4660\transformed\core-ktx-1.13.0\res
+app.youtubeweb.android.app-appcompat-resources-1.7.0-36 C:\Users\bmxja\.gradle\caches\8.13\transforms\f455e13534cd724ce94b851afefe735b\transformed\appcompat-resources-1.7.0\res
+app.youtubeweb.android.app-window-1.0.0-37 C:\Users\bmxja\.gradle\caches\8.13\transforms\f7b8094316b6e0aef28f3513289d5a19\transformed\window-1.0.0\res
+app.youtubeweb.android.app-pngs-38 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\generated\res\pngs\debug
+app.youtubeweb.android.app-resValues-39 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\generated\res\resValues\debug
+app.youtubeweb.android.app-updated_navigation_xml-40 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\generated\updated_navigation_xml\debug
+app.youtubeweb.android.app-packageDebugResources-41 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+app.youtubeweb.android.app-packageDebugResources-42 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+app.youtubeweb.android.app-debug-43 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\build\intermediates\merged_res\debug\mergeDebugResources
+app.youtubeweb.android.app-debug-44 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\src\debug\res
+app.youtubeweb.android.app-main-45 C:\Users\bmxja\OneDrive\Desktop\Youtube Web_v1.0\app\src\main\res

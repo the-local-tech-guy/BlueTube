@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "app.youtubeweb.android.app-mergeDebugResources-40:/values-watch-v20/values-watch-v20.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\bmxja\\.gradle\\caches\\8.13\\transforms\\937883ad755d7fcd8abeafd71a01dba1\\transformed\\core-splashscreen-1.2.0\\res\\values-watch-v20\\values-watch-v20.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,129,205,280,357,428,496,566",
+                        "endColumns": "73,75,74,76,70,67,69,67",
+                        "endOffsets": "124,200,275,352,423,491,561,629"
+                    },
+                    "to": {
+                        "startLines": "9,10,11,12,13,14,15,16",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "635,709,785,860,937,1008,1076,1146",
+                        "endColumns": "73,75,74,76,70,67,69,67",
+                        "endOffsets": "704,780,855,932,1003,1071,1141,1209"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\bmxja\\OneDrive\\Desktop\\Youtube Web_v1.0\\app\\src\\main\\res\\values-watch\\styles.xml",
+                    "from": {
+                        "startLines": "2,6,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "57,284,523",
+                        "endLines": "5,9,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "278,517,758"
+                    },
+                    "to": {
+                        "startLines": "17,21,25",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "1214,1437,1672",
+                        "endLines": "20,24,28",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "1432,1667,1904"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\bmxja\\OneDrive\\Desktop\\Youtube Web_v1.0\\app\\src\\main\\res\\values-watch\\colors.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "57,137,217,297,389,471,563",
+                        "endColumns": "78,78,78,90,80,90,79",
+                        "endOffsets": "131,211,291,383,465,557,638"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,134,213,292,383,464,555",
+                        "endColumns": "78,78,78,90,80,90,79",
+                        "endOffsets": "129,208,287,378,459,550,630"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,3134 @@
+[
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_profile_default.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_profile_default.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_cart.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_cart.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_merge_layout.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/merge_layout.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_search_my_apps.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_search_my_apps.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_back_product_details.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_back_product_details.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_applied_rewards.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_applied_rewards.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_bookmark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_bookmark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_appear_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_appear_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_placeholder_light.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_placeholder_light.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_page_button.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_page_button.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_checkbox_to_unchecked_box_inner_merged_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_checkbox_to_unchecked_box_inner_merged_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_chip_background_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_chip_background_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_crossnew.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_crossnew.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_apps_list_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_apps_list_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral94.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral94.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/menu_bottom_nav_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_timeout_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_timeout_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_select_dialog_multichoice_material.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/select_dialog_multichoice_material.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_fragment_open_enter.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/fragment_open_enter.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_btn_checkbox_checked_mtrl_animation_interpolator_1.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_1.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_fab_efab_background_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_fab_efab_background_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-mdpi_splash.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-mdpi/splash.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_filter_main_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_filter_main_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-anydpi_ic_call_answer_video.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-anydpi/ic_call_answer_video.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-mdpi_ic_call_answer_video_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-mdpi/ic_call_answer_video_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_post_grid.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_post_grid.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_category.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_category.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_coupons.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_coupons.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-mdpi_ic_call_answer_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-mdpi/ic_call_answer_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_no_post.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_no_post.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_onesignal_fade_out.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/onesignal_fade_out.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_chip_state_list_anim.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_chip_state_list_anim.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_n_cross.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/n_cross.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_checkbox_to_checked_box_outer_merged_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_checkbox_to_checked_box_outer_merged_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_empty_cart_new.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_empty_cart_new.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_fragment_close_enter.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/fragment_close_enter.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral24.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral24.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_forgot_password.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_forgot_password.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxxhdpi_ic_call_decline.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxxhdpi/ic_call_decline.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_time_chip.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_time_chip.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_in_stock_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/in_stock_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_expand_button.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/expand_button.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_assist_chip_stroke_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_assist_chip_stroke_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_tooltip_frame_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/tooltip_frame_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_close_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/close_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_share.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-hdpi_ic_call_answer_video.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-hdpi/ic_call_answer_video.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_option.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_option.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_chat_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/chat_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_setting_view_compose.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_setting_view_compose.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_custom_progress_2.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/custom_progress_2.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_launcher_main_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_launcher_main_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_language_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_language_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xhdpi_ic_call_answer_video.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xhdpi/ic_call_answer_video.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_rewards.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_rewards.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_textfield_stroke_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_textfield_stroke_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_edittextbackground.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/edittextbackground.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_no_bookmark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_no_bookmark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_cursor_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_cursor_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_material_ic_menu_arrow_down_black_24dp.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/material_ic_menu_arrow_down_black_24dp.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_category_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_category_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_radio_checked_2.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_radio_checked_2.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_floating_new.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/floating_new.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_popupmenu_overlay_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_popupmenu_overlay_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_timepicker_button_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_timepicker_button_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout-v28_ams_sub_side_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout-v28/ams_sub_side_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_placeholder.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_placeholder.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/raw_animation.json.flat",
+        "source": "app.youtubeweb.android.app-main-44:/raw/animation.json"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_m3_sys_motion_easing_standard_accelerate.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/m3_sys_motion_easing_standard_accelerate.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/raw_translate_models_metadata.json.flat",
+        "source": "app.youtubeweb.android.app-main-44:/raw/translate_models_metadata.json"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_grid_gallery.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_grid_gallery.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_placeholder_img_2.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_placeholder_img_2.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_app_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_app_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxhdpi_splash.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxhdpi/splash.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_m3_bottom_sheet_slide_out.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/m3_bottom_sheet_slide_out.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_slider_active_tick_marks_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_slider_active_tick_marks_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_pages_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_pages_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_arrow_without_root.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_arrow_without_root.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_arrow_down_24dp.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_arrow_down_24dp.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_dumy_play_offline.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/dumy_play_offline.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_cross.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_cross.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout-land_material_timepicker.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout-land/material_timepicker.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_switch_thumb_material_light.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/switch_thumb_material_light.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_cart_product_details.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_cart_product_details.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_enter_from_right.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/enter_from_right.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_a_m_s_custom_category.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_a_m_s_custom_category.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_camera_webview.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_camera_webview.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_personalized_hint_foreground.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_personalized_hint_foreground.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_slider_thumb_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_slider_thumb_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_no_post_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_no_post_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_bg_checkbox_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/bg_checkbox_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_custom_progress.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/custom_progress.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_my_apps_recyclerview_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/my_apps_recyclerview_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/raw_com_android_billingclient_heterodyne_info.flat",
+        "source": "app.youtubeweb.android.app-main-44:/raw/com_android_billingclient_heterodyne_info"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xhdpi_ic_call_decline_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xhdpi/ic_call_decline_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-hdpi_ic_call_answer_video_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-hdpi/ic_call_answer_video_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_rounded_dialog.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/rounded_dialog.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_image_frame.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/image_frame.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_navigation_item_ripple_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_navigation_item_ripple_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_track_location.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_track_location.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_getting_started.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_getting_started.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_bg_rounded_corners.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/bg_rounded_corners.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_apply_coupon.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_apply_coupon.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_radio_to_off_mtrl_ring_outer_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_radio_to_off_mtrl_ring_outer_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_timepicker_button_ripple_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_timepicker_button_ripple_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xhdpi_ic_os_notification_fallback_white_24dp.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xhdpi/ic_os_notification_fallback_white_24dp.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_visibility_off.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_visibility_off.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_custom_pages.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_custom_pages.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_search_black_24.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_search_black_24.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_product_details.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_product_details.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_widget_seekbar.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_widget_seekbar.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_menu_post_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/menu_post_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_dynamic_default_color_primary_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_dynamic_default_color_primary_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_star.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_splash.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_more_profile.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_more_profile.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxxhdpi_splash_appetize.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxxhdpi/splash_appetize.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_button_foreground_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_button_foreground_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/raw_cloudflare.crt.flat",
+        "source": "app.youtubeweb.android.app-main-44:/raw/cloudflare.crt"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_fragment_fast_out_extra_slow_in.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/fragment_fast_out_extra_slow_in.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_page_code_border.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/page_code_border.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_elevated_chip_background_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_elevated_chip_background_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_new_review.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_new_review.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_placeholder_img.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_placeholder_img.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_settings_compose.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_settings_compose.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_bg_radio_button_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/bg_radio_button_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_timepicker_dialog.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_timepicker_dialog.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/font_outfit_bold.ttf.flat",
+        "source": "app.youtubeweb.android.app-main-44:/font/outfit_bold.ttf"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_fade_out.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/fade_out.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_bg_checkbox.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/bg_checkbox.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_app_logo900x419_3.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/app_logo900x419_3.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_mtrl_chip_checked_black.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_mtrl_chip_checked_black.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_activity_gallery.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/activity_gallery.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_timepicker_textinput_display.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_timepicker_textinput_display.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_radio_to_off_mtrl_ring_outer_path_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_radio_to_off_mtrl_ring_outer_path_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_arrow_down.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_arrow_down.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_grid_select.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_grid_select.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_filter.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_filter.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_minus.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_minus.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxhdpi_iap_android.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxhdpi/iap_android.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_edit_profile.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_edit_profile.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_textfield_input_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_textfield_input_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_btn_elevated_btn_state_list_anim.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_btn_elevated_btn_state_list_anim.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_dynamic_dark_primary_text_disable_only.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_dynamic_dark_primary_text_disable_only.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-ldpi_ic_call_decline.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-ldpi/ic_call_decline.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_extended_fab_change_size_collapse_motion_spec.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_extended_fab_change_size_collapse_motion_spec.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral98.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral98.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_btn_radio_to_on_mtrl_animation_interpolator_0.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/btn_radio_to_on_mtrl_animation_interpolator_0.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_dialog_permission.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/dialog_permission.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_forgot_password_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_forgot_password_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_hint_foreground.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_hint_foreground.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/font_outfit_medium.ttf.flat",
+        "source": "app.youtubeweb.android.app-main-44:/font/outfit_medium.ttf"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_m3_password_eye.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/m3_password_eye.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/raw_map_style.json.flat",
+        "source": "app.youtubeweb.android.app-main-44:/raw/map_style.json"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_m3_sys_motion_easing_linear.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/m3_sys_motion_easing_linear.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_navigation_bar_item_with_indicator_icon_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_navigation_bar_item_with_indicator_icon_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_orders_profile_new.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_orders_profile_new.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxhdpi_ic_call_decline_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxhdpi/ic_call_decline_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_calendar_item_disabled_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_calendar_item_disabled_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_pages_detail.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_pages_detail.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-hdpi_ic_call_decline_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-hdpi/ic_call_decline_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_google.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_google.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_search.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_search.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_support_simple_spinner_dropdown_item.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/support_simple_spinner_dropdown_item.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_test_level_drawable.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/test_level_drawable.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_new_carticon.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/new_carticon.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxxhdpi_ic_call_answer_video.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxxhdpi/ic_call_answer_video.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_fragment_fade_enter.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/fragment_fade_enter.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xhdpi_ic_call_answer.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xhdpi/ic_call_answer.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_radial_view_group.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_radial_view_group.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_m3_chip_checked_circle.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_m3_chip_checked_circle.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_all_apps_grid_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/all_apps_grid_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_timepicker_display_background_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_timepicker_display_background_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_material_ic_menu_arrow_up_black_24dp.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/material_ic_menu_arrow_up_black_24dp.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_cart_empty_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_cart_empty_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_slider_halo_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_slider_halo_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_gallery_indicator_unselected.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/gallery_indicator_unselected.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_wishlist_added.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_wishlist_added.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_enter_from_left.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/enter_from_left.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_launch_screen.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_launch_screen.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_page_indicator_unselected.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/page_indicator_unselected.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_checkbox_to_checked_box_inner_merged_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_checkbox_to_checked_box_inner_merged_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_extended_fab_show_motion_spec.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_extended_fab_show_motion_spec.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxxhdpi_ic_call_answer_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxxhdpi/ic_call_answer_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_tick_black.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_tick_black.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_post_background2.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/post_background2.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_edit_profile.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_edit_profile.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_bg_radio_button.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/bg_radio_button.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_m3_tabs_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/m3_tabs_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_logout_profile_new.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_logout_profile_new.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_page_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_page_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_iap_ios.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/iap_ios.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xhdpi_ic_call_answer_video_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xhdpi/ic_call_answer_video_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_chip_stroke_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_chip_stroke_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_m3_selection_control_ripple.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/m3_selection_control_ripple.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/font_outfit_light.ttf.flat",
+        "source": "app.youtubeweb.android.app-main-44:/font/outfit_light.ttf"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_post_filter_category.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_post_filter_category.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_map_marker.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_map_marker.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_rewards_logo.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_rewards_logo.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_select_dialog_item_material.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/select_dialog_item_material.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_widget_seekbar_material.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_widget_seekbar_material.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_floatoptions.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/floatoptions.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_app_logo900x419_2.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/app_logo900x419_2.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_arrow_next.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_arrow_next.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_buttonround.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/buttonround.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_post_tags_compose.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_post_tags_compose.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_product_gallery_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_product_gallery_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_filter.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_filter.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_elipse.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_elipse.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_no_bookmark_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_no_bookmark_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_material.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_material.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-ldpi_ic_call_answer_video_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-ldpi/ic_call_answer_video_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/mipmap-anydpi-v33_ic_launcher_main.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/mipmap-anydpi-v33/ic_launcher_main.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_rewards_logo_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_rewards_logo_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_rewards.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_rewards.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_radiobutton_button_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_radiobutton_button_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_m3_side_sheet_slide_out.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/m3_side_sheet_slide_out.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_star_half.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_star_half.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_timepicker.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_timepicker.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_personalized__highlighted_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_personalized__highlighted_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_clock_display_divider.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_clock_display_divider.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_tabs_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_tabs_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_checkbox_button_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_checkbox_button_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_timepicker_display_ripple_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_timepicker_display_ripple_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_menu_sub_item_recycler.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_menu_sub_item_recycler.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/xml_rapid_response_client_defaults.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/xml/rapid_response_client_defaults.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_textfield_filled_background_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_textfield_filled_background_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_switch_track_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_switch_track_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_fragment_open_exit.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/fragment_open_exit.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_side_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_side_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_webview_titlebar.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_webview_titlebar.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_dark_highlighted_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_dark_highlighted_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_order_empty.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_order_empty.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_star_reviews.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_star_reviews.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_notify_icon.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_notify_icon.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_dark_default_color_primary_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_dark_default_color_primary_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_checkbox_button_icon_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_checkbox_button_icon_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_premium_purchase.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_premium_purchase.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_on_primary_disabled.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_on_primary_disabled.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_bookmark_select.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_bookmark_select.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_notification_popup_bell.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_notification_popup_bell.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_language_confirmation_dialog.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/language_confirmation_dialog.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_mtrl_checked_circle.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_mtrl_checked_circle.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_heart_product_details_unselected.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_heart_product_details_unselected.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_offline.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_offline.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_timepicker_clockface.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_timepicker_clockface.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_timepicker_modebutton_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_timepicker_modebutton_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_material_ic_clear_black_24dp.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/material_ic_clear_black_24dp.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ime_secondary_split_test_activity.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ime_secondary_split_test_activity.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_post_compose.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_post_compose.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_bell_settings_notifications.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_bell_settings_notifications.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_backforward.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_backforward.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_dark_hint_foreground.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_dark_hint_foreground.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_new_review_full_star.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_new_review_full_star.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_sub_side_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_sub_side_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_my_apps.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_my_apps.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_fast_out_slow_in.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/fast_out_slow_in.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_percentage.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_percentage.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/font_outfit_semi_bold.ttf.flat",
+        "source": "app.youtubeweb.android.app-main-44:/font/outfit_semi_bold.ttf"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_timepicker_clock_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_timepicker_clock_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_clockface_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_clockface_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_m3_alert_dialog_actions.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/m3_alert_dialog_actions.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_on_background_emphasis_high_type.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_on_background_emphasis_high_type.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_hamburg.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_hamburg.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-night_material_timepicker_button_stroke.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-night/material_timepicker_button_stroke.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_change_password.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_change_password.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xhdpi_splash_appetize.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xhdpi/splash_appetize.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_card_ripple_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_card_ripple_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_order_empty_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_order_empty_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_m3_appbar_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/m3_appbar_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_app_icons.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/app_icons.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_page_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_page_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_linear_indeterminate_line2_head_interpolator.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/linear_indeterminate_line2_head_interpolator.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_sentry_user_feedback_button_logo_24.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/sentry_user_feedback_button_logo_24.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_btn_radio_to_off_mtrl_animation_interpolator_0.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/btn_radio_to_off_mtrl_animation_interpolator_0.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_mtrl_chip_checked_circle.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_mtrl_chip_checked_circle.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_bottom_bar.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_bottom_bar.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_my_apps.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_my_apps.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_btn_checkbox_checked_mtrl.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/btn_checkbox_checked_mtrl.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_refresh.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_consent.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_consent.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_address_profile.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_address_profile.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_sentry_oval_button_ripple_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/sentry_oval_button_ripple_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_gallery_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/gallery_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_chip_assist_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_chip_assist_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_post_search.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_post_search.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_language_download.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_language_download.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxhdpi_ic_call_answer_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxhdpi/ic_call_answer_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_splash_appetize.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/splash_appetize.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/xml_network_security_config.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_file_manager.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_file_manager.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-mdpi_ic_os_notification_fallback_white_24dp.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-mdpi/ic_os_notification_fallback_white_24dp.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_text_button_background_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_text_button_background_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-anydpi_ic_call_answer_video_low.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-anydpi/ic_call_answer_video_low.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral6.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral6.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_gallery_webview.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_gallery_webview.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_search_recycler_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/search_recycler_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_extended_fab_state_list_animator.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_extended_fab_state_list_animator.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_search_close.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_search_close.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/xml_provider_paths.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/xml/provider_paths.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_star_product_details.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_star_product_details.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_tonal_button_ripple_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_tonal_button_ripple_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_cart.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_cart.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-ldpi_ic_call_answer_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-ldpi/ic_call_answer_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_2.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_2.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_textfield_label_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_textfield_label_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_no_internet.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_no_internet.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_bg_rewards.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/bg_rewards.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_btn_checkbox_unchecked_mtrl.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/btn_checkbox_unchecked_mtrl.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_rewards_new.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_rewards_new.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_push_notifications_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_push_notifications_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_dynamic_dark_default_color_secondary_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_dynamic_dark_default_color_secondary_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_activity_chat.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_slider_active_track_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_slider_active_track_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_on_primary_emphasis_high_type.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_on_primary_emphasis_high_type.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_red_circle_cart.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/red_circle_cart.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_card_foreground_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_card_foreground_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_dialog_edittext.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_dialog_edittext.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_multi_site.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_multi_site.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_my_apps.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_my_apps.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_fragment.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_fragment.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/font_outfit_black.ttf.flat",
+        "source": "app.youtubeweb.android.app-main-44:/font/outfit_black.ttf"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_cart_minus.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_cart_minus.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_sentry_dialog_user_feedback.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/sentry_dialog_user_feedback.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_button_ripple_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_button_ripple_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_gallery_indicator_selected.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/gallery_indicator_selected.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/xml_data_extraction_rules.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_dark_default_color_secondary_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_dark_default_color_secondary_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-anydpi_ic_call_answer_low.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-anydpi/ic_call_answer_low.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_review.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_review.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-hdpi_ic_os_notification_fallback_white_24dp.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-hdpi/ic_os_notification_fallback_white_24dp.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_m3_tabs_rounded_line_indicator.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/m3_tabs_rounded_line_indicator.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-hdpi_ic_call_answer_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-hdpi/ic_call_answer_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_text_button_ripple_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_text_button_ripple_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_drawer_layout.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/drawer_layout.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_radio_to_off_mtrl_dot_group_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_radio_to_off_mtrl_dot_group_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_dynamic_default_color_secondary_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_dynamic_default_color_secondary_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_m3_auto_complete_simple_item.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/m3_auto_complete_simple_item.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_linear_indeterminate_line1_head_interpolator.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/linear_indeterminate_line1_head_interpolator.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/menu_web_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/menu/web_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_ams_sub_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_ams_sub_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxhdpi_iap_ios.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxhdpi/iap_ios.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_floating.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/floating.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_circle.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/circle.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_detail_layout.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_detail_layout.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_merge_apps.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_merge_apps.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_personalized_color_primary_text_inverse.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_personalized_color_primary_text_inverse.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_button.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_button.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_radio_checked_2_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_radio_checked_2_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_recyclerview.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_recyclerview.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_user.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_user.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_default_color_secondary_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_default_color_secondary_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_profile.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_activity_home.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/activity_home.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_empty_wishlist.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_empty_wishlist.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xhdpi_ic_call_decline.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xhdpi/ic_call_decline.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_sentry_logo_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/sentry_logo_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_filter_sub_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_filter_sub_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_list_select.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_list_select.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_apps_list_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/apps_list_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_m3_motion_fade_enter.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/m3_motion_fade_enter.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_radio_unchecked_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_radio_unchecked_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_password_show.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_password_show.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_efab_ripple_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_efab_ripple_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_out_of_stock_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/out_of_stock_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_new_review.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_new_review.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxxhdpi_ic_os_notification_fallback_white_24dp.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxxhdpi/ic_os_notification_fallback_white_24dp.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_search_close.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_search_close.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xhdpi_common_full_open_on_phone.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xhdpi/common_full_open_on_phone.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_cross_light_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/cross_light_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_category_layout.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_category_layout.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_custom_web.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_custom_web.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_timepicker_button_background_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_timepicker_button_background_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_widget_checkbox.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_widget_checkbox.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_download_language_splash_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/download_language_splash_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_widget_switch.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_widget_switch.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_chat_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_chat_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_tags_compose_layout.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_tags_compose_layout.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_icon_button_icon_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_icon_button_icon_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_divider_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_divider_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_tabs_ripple_color_secondary.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_tabs_ripple_color_secondary.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_no_product_image.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_no_product_image.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_post_blog_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_post_blog_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_personalized_primary_inverse_text_disable_only.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_personalized_primary_inverse_text_disable_only.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_edit.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_bg_circle.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/bg_circle.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_m3_motion_fade_exit.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/m3_motion_fade_exit.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-ldpi_ic_call_answer.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-ldpi/ic_call_answer.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_post_tags.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_post_tags.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_timepicker_secondary_text_button_ripple_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_timepicker_secondary_text_button_ripple_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_iap_order_details.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_iap_order_details.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_group_5340.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_group_5340.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_login_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_login_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_empty_wishlist_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_empty_wishlist_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_switch_thumb_material_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/switch_thumb_material_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_wish.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_wish.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_button_outline_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_button_outline_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_launcher_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_m3_chip_check.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_m3_chip_check.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_activity_chat_sdk.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/activity_chat_sdk.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_timepicker_clock_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_timepicker_clock_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxxhdpi_ic_call_answer_video_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxxhdpi/ic_call_answer_video_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_m3_popupmenu_background_overlay.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/m3_popupmenu_background_overlay.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_product_details.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_product_details.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_empty.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_empty.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_no_internet_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_no_internet_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_text_button_foreground_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_text_button_foreground_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral12.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral12.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_delete_account_new.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_delete_account_new.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_ml_kit.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_ml_kit.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_filter_sub_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_filter_sub_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_appbar_overlay_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_appbar_overlay_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_preference_list_divider_material.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/preference_list_divider_material.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_dumy_media_layout.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/dumy_media_layout.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_language_download_fail.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_language_download_fail.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_new_ams_slider_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/new_ams_slider_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_product_details_page_indicator_selected.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/product_details_page_indicator_selected.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_simple_web_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_simple_web_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_navigation_empty_icon.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/navigation_empty_icon.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_cart_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_cart_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/raw_consumer_onesignal_keep.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/raw/consumer_onesignal_keep.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_appearance.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_appearance.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_my_orders.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_my_orders.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_profile.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_filter_select.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_filter_select.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_splashscreen.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/splashscreen.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_icon_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/icon_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_radio_to_on_mtrl_ring_outer_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_radio_to_on_mtrl_ring_outer_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_profile_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_profile_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_dynamic_primary_text_disable_only.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_dynamic_primary_text_disable_only.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_activity_auth.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/mipmap-anydpi-v33_ic_launcher.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/mipmap-anydpi-v33/ic_launcher.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral17.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral17.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_language_compose.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_language_compose.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_button_compose.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_button_compose.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_cancel.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_cancel.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral87.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral87.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_on_surface_disabled.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_on_surface_disabled.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_card_stroke_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_card_stroke_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxhdpi_ic_call_answer_video_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxhdpi/ic_call_answer_video_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_card_state_list_anim.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_card_state_list_anim.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_setting_profile_new.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_setting_profile_new.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_tabs_icon_color_secondary.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_tabs_icon_color_secondary.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_placeholder_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_placeholder_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_home.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_chip_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_chip_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral92.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral92.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_menu_post_grid.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/menu_post_grid.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-mdpi_ic_call_answer_video.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-mdpi/ic_call_answer_video.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_simple_item_ripple_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_simple_item_ripple_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_facebook.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_facebook.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_product_list_filter.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_product_list_filter.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_on_surface_emphasis_high_type.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_on_surface_emphasis_high_type.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_menu_gallery.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/menu_gallery.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_primary_text_disable_only.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_primary_text_disable_only.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_all_apps_list_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/all_apps_list_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-hdpi_splash.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-hdpi/splash.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_dynamic_dark_highlighted_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_dynamic_dark_highlighted_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_extended_fab_hide_motion_spec.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_extended_fab_hide_motion_spec.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_btn_radio_on_mtrl.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/btn_radio_on_mtrl.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral96.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral96.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_featured.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_featured.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ams_logo_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ams_logo_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_m3_sys_motion_easing_emphasized.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/m3_sys_motion_easing_emphasized.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/font_outfit_regular.ttf.flat",
+        "source": "app.youtubeweb.android.app-main-44:/font/outfit_regular.ttf"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_btn_checkbox_unchecked_to_checked_mtrl_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/btn_checkbox_unchecked_to_checked_mtrl_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_switch_thumb_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_switch_thumb_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_fragment_fade_exit.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/fragment_fade_exit.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_radio_unchecked.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_radio_unchecked.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_sort_new.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_sort_new.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_timepicker_display_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_timepicker_display_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_chat_profile_new.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_chat_profile_new.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_left_arrow.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_left_arrow.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_checkbox_to_checked_icon_null_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_checkbox_to_checked_icon_null_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_personalized__highlighted_text_inverse.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_personalized__highlighted_text_inverse.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_plus_blue.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_plus_blue.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_full_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_full_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxhdpi_ic_os_notification_fallback_white_24dp.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxhdpi/ic_os_notification_fallback_white_24dp.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_postlist_view2.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_postlist_view2.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_tabs_icon_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_tabs_icon_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-mdpi_ic_call_decline.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-mdpi/ic_call_decline.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_forward.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_forward.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxxhdpi_splash.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxxhdpi/splash.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-ldpi_ic_call_answer_video.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-ldpi/ic_call_answer_video.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_language.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_language.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_material_ic_keyboard_arrow_left_black_24dp.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/material_ic_keyboard_arrow_left_black_24dp.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_1.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_1.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout-land_material_clock_period_toggle_land.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout-land/material_clock_period_toggle_land.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_cart_empty.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_cart_empty.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_dark_primary_text_disable_only.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_dark_primary_text_disable_only.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_tab_selector_product_details.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/tab_selector_product_details.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral22.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral22.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_two_cycle_interpolator.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/two_cycle_interpolator.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_activity_empty.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/activity_empty.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_post_category.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_post_category.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_menu_search_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/menu_search_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_navigation_item_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_navigation_item_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_m3_sys_motion_easing_emphasized_decelerate.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/m3_sys_motion_easing_emphasized_decelerate.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_dropdown.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_dropdown.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-hdpi_ic_call_answer.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-hdpi/ic_call_answer.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_search_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/search_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_cart_products_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/cart_products_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-hdpi_ic_call_decline.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-hdpi/ic_call_decline.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_material_ic_keyboard_arrow_right_black_24dp.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/material_ic_keyboard_arrow_right_black_24dp.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_offline_banner.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_offline_banner.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_chip_input_combo.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_chip_input_combo.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_radio_to_on_mtrl_ring_outer_path_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_radio_to_on_mtrl_ring_outer_path_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_dynamic_dark_hint_foreground.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_dynamic_dark_hint_foreground.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_compat_splash_screen_no_icon_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/compat_splash_screen_no_icon_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_search_background_title.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/search_background_title.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_widget_switch_compat.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_widget_switch_compat.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_fab_ripple_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_fab_ripple_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_reviews_product_details.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_reviews_product_details.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_slider_halo_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_slider_halo_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/xml_image_share_filepaths.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/xml/image_share_filepaths.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_onesignal_fade_in.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/onesignal_fade_in.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_language_recycler_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/language_recycler_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_timepicker_button_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_timepicker_button_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_all_app_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/all_app_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_on_background_emphasis_medium.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_on_background_emphasis_medium.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_webview_iframe.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_webview_iframe.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_page_list_compose.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_page_list_compose.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_vector_tint_theme_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/vector_tint_theme_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_timepicker_secondary_text_button_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_timepicker_secondary_text_button_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_search.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_dynamic_highlighted_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_dynamic_highlighted_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_navigation_bar_item_with_indicator_label_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_navigation_bar_item_with_indicator_label_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_clock_black_24dp.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_clock_black_24dp.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_setting_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_setting_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_btn_checkbox_checked_to_unchecked_mtrl_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/btn_checkbox_checked_to_unchecked_mtrl_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/mipmap-anydpi_ic_launcher_main.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/mipmap-anydpi/ic_launcher_main.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_product_details_page_indicator_unselected.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/product_details_page_indicator_unselected.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_app_logo900x419_1.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/app_logo900x419_1.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_splash_bg_full.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/splash_bg_full.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-hdpi_common_full_open_on_phone.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-hdpi/common_full_open_on_phone.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_m3_alert_dialog_title.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/m3_alert_dialog_title.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_personalized_color_secondary_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_personalized_color_secondary_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_ref_palette_dynamic_neutral4.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_ref_palette_dynamic_neutral4.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_bookmark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_bookmark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_tnc_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_tnc_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_login_social_button_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/login_social_button_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_iap_android.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/iap_android.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_heart.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_heart.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_menuup.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_menuup.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_menu_right.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_menu_right.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_post_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_post_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_all_reviews_star_empty.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_all_reviews_star_empty.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_dustbin.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_dustbin.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-ldpi_ic_call_decline_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-ldpi/ic_call_decline_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_password_hide.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_password_hide.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_exit_from_left.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/exit_from_left.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxhdpi_ic_call_answer_video.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxhdpi/ic_call_answer_video.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/xml_backup_rules.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_linear_indeterminate_line1_tail_interpolator.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/linear_indeterminate_line1_tail_interpolator.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_consent_button_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/consent_button_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_timepicker_button_stroke.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_timepicker_button_stroke.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_add_to_cart.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_add_to_cart.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_ams_page_sub_compose.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_ams_page_sub_compose.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_app_icon.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/app_icon.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/raw_firebase_common_keep.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/raw/firebase_common_keep.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_post_compose2.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_post_compose2.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/xml_com_android_billingclient_phenotype.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/xml/com_android_billingclient_phenotype.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_textinput_timepicker.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_textinput_timepicker.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_consentview.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_consentview.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_multi_site_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/multi_site_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_compat_splash_screen.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/compat_splash_screen.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_sort.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_sort.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_vector_tint_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/vector_tint_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_location.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_location.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_cancel_rounded.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_cancel_rounded.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_clock_display.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_clock_display.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_site_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_site_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_postlist_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_postlist_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_layout_item_product_detail_photo.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/layout_item_product_detail_photo.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxxhdpi_ic_call_answer.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxxhdpi/ic_call_answer.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_information_material.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_information_material.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_tooltip_frame_light.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/tooltip_frame_light.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_clock_period_toggle.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_clock_period_toggle.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_no_products.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_no_products.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xhdpi_ic_call_answer_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xhdpi/ic_call_answer_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_bookmark_unselect.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_bookmark_unselect.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_sort.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_sort.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_menu.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_menu.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-mdpi_ic_call_answer.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-mdpi/ic_call_answer.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_language_dialog_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/language_dialog_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_all_reviews_star_full.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_all_reviews_star_full.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_menu_product_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/menu_product_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_menu_category_filter.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/menu_category_filter.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_change_password.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_change_password.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_post_sort.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_post_sort.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxhdpi_ic_call_decline.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxhdpi/ic_call_decline.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xhdpi_splash.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xhdpi/splash.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_category_material.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_category_material.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxxhdpi_ic_call_decline_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxxhdpi/ic_call_decline_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_reward_points.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_reward_points.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_bottom_sheet_dialog.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_bottom_sheet_dialog.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_btn_checkbox_checked_mtrl_animation_interpolator_0.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_custom_chat.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_custom_chat.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_post_category_compose.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_post_category_compose.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_post_filter_tag.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_post_filter_tag.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_m3_bottom_sheet_slide_in.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/m3_bottom_sheet_slide_in.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_app_grid.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_app_grid.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_m3_tabs_line_indicator.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/m3_tabs_line_indicator.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_error_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/error_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_button_round.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/button_round.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_float_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_float_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_list_fragment.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_list_fragment.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_slider_active_track_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_slider_active_track_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_checkbox_to_unchecked_icon_null_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_checkbox_to_unchecked_icon_null_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_login.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_m3_sys_motion_easing_standard.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/m3_sys_motion_easing_standard.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_information.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_information.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/mipmap-anydpi_ic_launcher_main_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/mipmap-anydpi/ic_launcher_main_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_time_input.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_time_input.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_default_color_primary_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_default_color_primary_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_radio_checked_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_radio_checked_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_web_view_main.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_web_view_main.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_dumy_review_star_grey.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_dumy_review_star_grey.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_select_dialog_singlechoice_material.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/select_dialog_singlechoice_material.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_custom_dialog.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/custom_dialog.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_navigation_item_icon_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_navigation_item_icon_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_consent_close_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/consent_close_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_material_cursor_drawable.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/material_cursor_drawable.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_m3_radiobutton_ripple.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/m3_radiobutton_ripple.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_merge_app_list_icon.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_merge_app_list_icon.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_heart_product_details_selected.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_heart_product_details_selected.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_grid.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_grid.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_search_close.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_search_close.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_mtrl_chip_close_circle.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_mtrl_chip_close_circle.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_menu_product_grid.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/menu_product_grid.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_cross_light.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/cross_light.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_search_left.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_search_left.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_placeholder.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/placeholder.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_cancel_popup_new.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_cancel_popup_new.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_menu_item_recycler.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_menu_item_recycler.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_heart_red.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_heart_red.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-xxhdpi_ic_call_answer.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-xxhdpi/ic_call_answer.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_dynamic_dark_default_color_primary_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_dynamic_dark_default_color_primary_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_chat_background.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/chat_background.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_dropdown.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_dropdown.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_personalized_hint_foreground_inverse.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_personalized_hint_foreground_inverse.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_fade_in.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/fade_in.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_btn_state_list_anim.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_btn_state_list_anim.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_activity_main.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_slider_inactive_track_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_slider_inactive_track_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_restore_purchase.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_restore_purchase.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_new_review_empty_star.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_new_review_empty_star.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_discount_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_discount_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_sentry_edit_text_border.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/sentry_edit_text_border.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_appmysite.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_appmysite.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_tabs_text_color_secondary.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_tabs_text_color_secondary.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_onesignal_bgimage_notif_layout.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/onesignal_bgimage_notif_layout.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_post_star.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/post_star.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_m3_side_sheet_slide_in.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/m3_side_sheet_slide_in.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_search_background_title_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/search_background_title_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_empty_settings_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_empty_settings_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_dr_divider_line.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/dr_divider_line.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-night_material_timepicker_modebutton_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-night/material_timepicker_modebutton_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ime_base_split_test_activity.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ime_base_split_test_activity.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_m3_tabs_transparent_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/m3_tabs_transparent_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_radio_checked.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_radio_checked.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_page_compose_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_page_compose_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_new_searchicon.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/new_searchicon.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_fragment_reviews.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/fragment_reviews.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_radio_to_on_mtrl_dot_group_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_radio_to_on_mtrl_dot_group_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_btn_radio_on_to_off_mtrl_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/btn_radio_on_to_off_mtrl_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_currency_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_currency_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_empty_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_empty_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_navigation_item_background_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_navigation_item_background_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_on_primary_emphasis_medium.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_on_primary_emphasis_medium.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_tabs_ripple_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_tabs_ripple_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_highlighted_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_highlighted_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_post_filter.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_post_filter.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_card_elevated_state_list_anim.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_card_elevated_state_list_anim.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_custom_checkbox.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/custom_checkbox.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_slider_inactive_tick_marks_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_slider_inactive_tick_marks_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_move_to_bottom.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/move_to_bottom.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/font_outfit_thin.ttf.flat",
+        "source": "app.youtubeweb.android.app-main-44:/font/outfit_thin.ttf"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_fragment_close_exit.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/fragment_close_exit.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_filled_icon_button_container_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_filled_icon_button_container_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_language_dialog_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/language_dialog_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_back_arrow.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_back_arrow.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_btn_checkbox_to_unchecked_check_path_merged_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/btn_checkbox_to_unchecked_check_path_merged_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_add_to_cart_product_listing_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/add_to_cart_product_listing_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_placeholder_img_3.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_placeholder_img_3.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_on_surface_emphasis_medium.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_on_surface_emphasis_medium.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_all_app_img.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/all_app_img.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_close.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_language_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_language_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_cart_compose_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_cart_compose_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_titlebar_main.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_titlebar_main.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_navigation_bar_ripple_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_navigation_bar_ripple_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_post_sort.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_post_sort.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_material_ic_calendar_black_24dp.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/material_ic_calendar_black_24dp.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_change_password_profile.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_change_password_profile.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_button_background_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_button_background_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/mipmap-anydpi-v33_ic_launcher_round.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/mipmap-anydpi-v33/ic_launcher_round.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_compose_view_login.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_compose_view_login.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_cart_add.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_cart_add.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_btn_more.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/btn_more.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_menu_right_new.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_menu_right_new.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_elevated_chip_state_list_anim.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_elevated_chip_state_list_anim.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_m3_sys_motion_easing_emphasized_accelerate.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/m3_sys_motion_easing_emphasized_accelerate.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/font_outfit_extra_bold.ttf.flat",
+        "source": "app.youtubeweb.android.app-main-44:/font/outfit_extra_bold.ttf"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_more_settings.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_more_settings.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_page_indicator_selected.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/page_indicator_selected.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_exit_from_right.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/exit_from_right.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_slider_inactive_track_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_slider_inactive_track_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_appicon.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/appicon.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_keyboard_black_24dp.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_keyboard_black_24dp.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_material_ic_edit_black_24dp.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/material_ic_edit_black_24dp.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_menu_compose_view_item.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_menu_compose_view_item.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_clear_black_24.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_clear_black_24.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-anydpi_ic_call_decline_low.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-anydpi/ic_call_decline_low.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_merge_apps_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_merge_apps_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_on_background_disabled.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_on_background_disabled.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_timepicker_time_input_stroke_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_timepicker_time_input_stroke_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_post_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/post_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_m3_side_sheet_dialog.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/m3_side_sheet_dialog.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_m3_chip_close.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_m3_chip_close.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/interpolator_m3_sys_motion_easing_standard_decelerate.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/interpolator/m3_sys_motion_easing_standard_decelerate.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_web_view_simple.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_web_view_simple.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_splash_screen_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/splash_screen_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_personalized_color_secondary_text_inverse.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_personalized_color_secondary_text_inverse.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_calendar_item_stroke_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_calendar_item_stroke_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_menu_item_recycler_background2.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/menu_item_recycler_background2.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_discount.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_discount.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_textfield_indicator_text_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_textfield_indicator_text_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_button_ripple_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_button_ripple_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-v31_m3_dynamic_hint_foreground.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-v31/m3_dynamic_hint_foreground.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/raw_com_android_billingclient_registration_info.binarypb.flat",
+        "source": "app.youtubeweb.android.app-main-44:/raw/com_android_billingclient_registration_info.binarypb"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_profile_dark.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_profile_dark.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_page_detail.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_page_detail.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_wishlist_profile.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_wishlist_profile.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_checked.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/checked.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-mdpi_ic_call_decline_low.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-mdpi/ic_call_decline_low.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_nc_post_list.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/nc_post_list.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_slider_thumb_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_slider_thumb_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_preference_dropdown_material.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/preference_dropdown_material.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_apps_grid_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_apps_grid_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_personalized_color_primary_text.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_personalized_color_primary_text.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_btn_radio_off_to_on_mtrl_animation.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/btn_radio_off_to_on_mtrl_animation.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_m3_alert_dialog.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/m3_alert_dialog.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/animator_m3_extended_fab_change_size_expand_motion_spec.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/animator/m3_extended_fab_change_size_expand_motion_spec.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_login_edittext_background.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/login_edittext_background.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_login_dialog.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/login_dialog.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_btn_radio_off_mtrl.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/btn_radio_off_mtrl.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_unchecked.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/unchecked.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_menu_sort_select.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/menu_sort_select.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-anydpi_ic_call_decline.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-anydpi/ic_call_decline.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_bg_write_review.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/bg_write_review.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_material_clockface_textview.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/material_clockface_textview.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_api_timeout.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/api_timeout.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_on_surface_stroke.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_on_surface_stroke.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable-anydpi_ic_call_answer.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable-anydpi/ic_call_answer.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_chip_ripple_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_chip_ripple_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color-night_material_timepicker_clockface.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color-night/material_timepicker_clockface.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_chat_icon.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_chat_icon.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_no_internet.png.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/no_internet.png"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_assist_chip_icon_tint_color.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_assist_chip_icon_tint_color.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_radiobutton_ripple_tint.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_radiobutton_ripple_tint.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_bg_solid_black_rounded.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/bg_solid_black_rounded.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_material_personalized_primary_text_disable_only.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/material_personalized_primary_text_disable_only.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_plus.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_plus.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_compose_view.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_compose_view.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_offline_banner_2.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_offline_banner_2.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/font_outfit_extra_light.ttf.flat",
+        "source": "app.youtubeweb.android.app-main-44:/font/outfit_extra_light.ttf"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_selection_control_ripple_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_selection_control_ripple_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/anim_linear_indeterminate_line2_tail_interpolator.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/anim/linear_indeterminate_line2_tail_interpolator.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/color_m3_fab_efab_foreground_color_selector.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/color/m3_fab_efab_foreground_color_selector.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_ic_arrow_back_black_24.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/ic_arrow_back_black_24.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/layout_ams_common_layout.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/layout/ams_common_layout.xml"
+    },
+    {
+        "merged": "app.youtubeweb.android.app-debug-42:/drawable_img_timeout.xml.flat",
+        "source": "app.youtubeweb.android.app-main-44:/drawable/img_timeout.xml"
+    }
+]

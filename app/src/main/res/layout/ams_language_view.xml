@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.appmysite.baselibrary.titlebar.AMSTitleBar
+        android:id="@+id/language_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/compose_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/language_title_bar"/>
+    <TextView
+        android:textSize="10sp"
+        android:textColor="@color/white_nine"
+        android:gravity="center"
+        android:id="@+id/tv_version_name"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>
